@@ -1,0 +1,57 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f9;
+    font-family: Arial, sans-serif;
+}
+
+.header,
+.footer {
+    background: #a43a40;
+    color: #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin: 15px auto;
+}
+
+.header p {
+    margin-bottom: 40px;
+}
+
+.footer p {
+    font-size: 0.8rem;
+    margin-top: 40px;
+}
+
+.scratch-container {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hidden-message {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #28a745, #218838);
+}
+
+canvas {
+    position: absolute;
+    inset: 0;
+    cursor: crosshair;
+}
